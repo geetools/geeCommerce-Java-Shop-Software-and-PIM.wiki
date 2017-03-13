@@ -20,3 +20,10 @@ geeCommerce is a modular eCommerce System built with Java 8+. Per default geeCom
          |--- tools/
          |--- webapp/
 
+### Directories Explained
+
+| Folder | Description |
+| --- | --- |
+| admin-panel | Root directory which contains the admin-panel web application. |
+| core | Contains the micro-core that mainly consists of a thin layer for gluing the modules together and provides a common API for creating controllers, templates, rest-interfaces and deals with connection-handling. |
+|  |  |
