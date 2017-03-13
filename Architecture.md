@@ -79,3 +79,23 @@ geeCommerce is a modular eCommerce System built with Java 8+. Per default geeCom
 | java | Contains the complete core java library. |
 | resources | Contains other none-java files. |
 
+#### modules/
+
+    modules/
+         |--- core/
+         |     |--- catalog/
+         |     |--- checkout/
+         |     |--- customer/
+         |     |--- dev/
+         |     |--- general/
+         |     |--- i18n/
+    [ ... ]
+         |--- ext/
+         |--- local/
+
+| Folder | Description |
+| --- | --- |
+| modules/core/ | Contains all core modules. |
+| modules/ext/ | Contains modules downloaded from external provider. |
+| modules/local/ | Contains self-coded custom modules. |
+
