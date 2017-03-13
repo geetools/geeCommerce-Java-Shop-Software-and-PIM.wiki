@@ -99,3 +99,31 @@ geeCommerce is a modular eCommerce System built with Java 8+. Per default geeCom
 | modules/ext/ | Contains modules downloaded from external provider. |
 | modules/local/ | Contains self-coded custom modules. |
 
+#### projects/
+
+    projects/
+         |--- demo/
+         |     |--- conf/
+         |     |--- custom/
+         |     |     |--- classes/
+         |     |     |--- resources/
+         |     |     |--- src/
+         |     |     |--- templates/
+         |     |     |--- log/
+         |     |     |--- modules/
+         |     |--- web/
+         |     |     |--- media/
+         |     |     |--- skin/
+
+| Folder | Description |
+| --- | --- |
+| projects/demo/conf/ | Contains system configuration specific to a project. |
+| projects/demo/custom/classes/ | Contains the project's compiled classes. |
+| projects/demo/custom/resources/ | Contains custom resources that will be available via the classpath. |
+| projects/demo/custom/src/ | Contains project specific classes, which may include overridden core-functionality. |
+| projects/demo/custom/templates/ | Contains project specific templates, which may include overridden core-templates. |
+| projects/demo/log/ | Contains project specific log files. |
+| projects/demo/modules/ | Contains linked modules. |
+| projects/demo/web/media/ | Contains product media. |
+| projects/demo/web/skin/ | Contains website theme files. |
+
