@@ -34,7 +34,7 @@ geeCommerce is a modular eCommerce System built with Java 8+. Per default geeCom
 | tools | Provides various tools for starting cron-jobs, linking modules or building the demo index. |
 | webapp | Contains the main directory that your webserver will point to. |
 
-#### admin-panel
+#### admin-panel/
 
     admin-panel/
          |--- src/
@@ -51,4 +51,31 @@ geeCommerce is a modular eCommerce System built with Java 8+. Per default geeCom
          |     |     |     |     |--- css/
          |     |     |     |     |--- js/
          |     |     |     |     |--- vendor/
+
+
+| Folder (relative to src/main/webapp) | Description |
+| --- | --- |
+| img | Common images. |
+| lib | Common js and css files. |
+| locales | Default language files for English and German. |
+| scripts/app/core | Core modules for attributes, configuration, url-rewrites etc. |
+| scripts/app/modules | Admin functionality for other core modules, such as catalog, customers, orders, CMS, asset management etc. |
+| scripts/app/widgets | Contains reusable widgets. |
+| scripts/css | Common app css files. |
+| scripts/js | Common app js files. |
+| scripts/vendor | Contains all external libraries and the geeCommerce admin functionality, including many reusable knockout bindings. |
+
+#### core/
+
+    core/
+         |--- src/
+         |     |--- main/
+         |     |     |--- java/
+         |     |     |--- resources/
+
+
+| Folder (relative to src/main) | Description |
+| --- | --- |
+| java | Contains the complete core java library. |
+| resources | Contains other none-java files. |
 
