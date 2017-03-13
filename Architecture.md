@@ -5,7 +5,7 @@ geeCommerce is a modular eCommerce System built with Java 8+. Per default geeCom
 * **elastic** - enables fast searches and provides facetting.
 * **Groovy** - adds higher flexibility to certain parts of your eCommerce application.
 * **Jersey** - provides a standard for creating your REST API.
-* **Freemarker** - provides you with a flexible templating system. Includes many simple to use directives and widgets for rapid templating.
+* **Freemarker** - provides you with a flexible templating system. It includes many simple to use directives and widgets for rapid templating.
 * **Bootstrap** - provides a grid system for creating mobile friendly store views and admin panel.
 * **Quartz Scheduler** - for scheduling your cron-jobs.
 
