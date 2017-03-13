@@ -10,14 +10,13 @@ geeCommerce is a modular eCommerce System built with Java 8+. Per default geeCom
 
 ## Directory Structure
 
-`
-geeCommerce Home/
-     |--- admin-panel/
-     |--- core/
-     |--- doc/
-     |--- log/
-     |--- modules/
-     |--- projects/
-     |--- tools/
-     |--- webapp/
-`
+    geeCommerce Home/
+         |--- admin-panel/
+         |--- core/
+         |--- doc/
+         |--- log/
+         |--- modules/
+         |--- projects/
+         |--- tools/
+         |--- webapp/
+
