@@ -9,6 +9,8 @@ geeCommerce is a modular eCommerce System built with Java 8+. Per default geeCom
 * **Bootstrap** - provides a grid system for creating mobile friendly store views and admin panel.
 * **Quartz Scheduler** - for scheduling your cron-jobs.
 
+The architecture is so modular that the micro-core actually knows nothing of the business-logic being executed. It simply provides the framework for gluing the modules together and manages the database connections. In order to understand how the project has been organized, have a look at the directory structure below.
+
 ## Directory Structure
 
     geeCommerce Home/
