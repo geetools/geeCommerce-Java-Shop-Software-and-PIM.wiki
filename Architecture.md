@@ -34,3 +34,21 @@ geeCommerce is a modular eCommerce System built with Java 8+. Per default geeCom
 | tools | Provides various tools for starting cron-jobs, linking modules or building the demo index. |
 | webapp | Contains the main directory that your webserver will point to. |
 
+#### admin-panel
+
+    admin-panel/
+         |--- src/
+         |     |--- main/
+         |     |     |--- webapp/
+         |     |     |     |--- img/
+         |     |     |     |--- lib/
+         |     |     |     |--- locales/
+         |     |     |     |--- scripts/
+         |     |     |     |     |--- app/
+         |     |     |     |     |     |--- core/
+         |     |     |     |     |     |--- modules/
+         |     |     |     |     |     |--- widgets/
+         |     |     |     |     |--- css/
+         |     |     |     |     |--- js/
+         |     |     |     |     |--- vendor/
+
